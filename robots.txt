@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://braintreewaterdamagepros.com/sitemap.xml
